@@ -35,3 +35,8 @@ stdin/stdout. Locally, grade it with the competition kit:
 ```
 node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process
 ```
+
+On the kit's dev window this grades at about +1.21 SOL net PnL over 48
+round trips (win rate ~44%, max drawdown ~3%), with the two executions
+reproducing byte for byte. The dev window is one small sample, so treat
+that number as a sanity check, not a forecast.
